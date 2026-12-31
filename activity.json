@@ -1,0 +1,365 @@
+{
+  "asOf": "2026-12-30",
+  "pulls": [
+    [
+      "google-research/timesfm",
+      613,
+      "Skip unused autoregressive steps for short TimesFM 2.5 forecasts",
+      "open"
+    ],
+    [
+      "awslabs/gluonts",
+      3400,
+      "Respect frequency multiples when slicing dataset entries by period",
+      "open"
+    ],
+    [
+      "man-group/dtale",
+      984,
+      "Preserve integer zeros when formatting floats at zero precision",
+      "merged"
+    ],
+    [
+      "microsoft/FLAML",
+      1737,
+      "fix(time_series): pair DataFrame targets with feature rows by position",
+      "merged"
+    ],
+    [
+      "google/grain",
+      1541,
+      "Keep dataset selection stable when scaling integer mix weights",
+      "open"
+    ],
+    [
+      "google-research/timesfm",
+      610,
+      "fix(timesfm_2p5): validate dynamic covariate batch sizes before splitting",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2456,
+      "fix(utils): bind IndexData binary operators per instance",
+      "open"
+    ],
+    [
+      "janestreet/PS7CompatibilityRules",
+      8,
+      "Match only literal GetAccessControl and SetAccessControl method names",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      467,
+      "Reuse formatted children when wrapping lists and tuples",
+      "open"
+    ],
+    [
+      "twosigma/beakerx_widgets",
+      101,
+      "Keep plot bounds ordered for constant negative coordinates",
+      "open"
+    ],
+    [
+      "google/etils",
+      863,
+      "Avoid a duplicate comma in pretty_repr for multiline singleton tuples",
+      "open"
+    ],
+    [
+      "microsoft/FLAML",
+      1736,
+      "fix(time_series): avoid reusing stale dates when formatting predictions",
+      "merged"
+    ],
+    [
+      "microsoft/FLAML",
+      1735,
+      "fix(time_series): handle datasets without categorical regressors",
+      "merged"
+    ],
+    [
+      "twosigma/marbles",
+      171,
+      "Preserve caller-owned streams in file assertions",
+      "open"
+    ],
+    [
+      "janestreet/PS7CompatibilityRules",
+      7,
+      "Avoid a null array error on unrelated Forms properties in NoHtmlParsing",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      214,
+      "Apply monthly natural gas prices across billing boundaries",
+      "open"
+    ],
+    [
+      "man-group/pytest-plugins",
+      267,
+      "pytest-shutil: restore environment variables on exceptions",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2453,
+      "fix(utils): use clock time for dated inputs to time_to_day_index",
+      "open"
+    ],
+    [
+      "janestreet/WindowsFirewall",
+      2,
+      "Handle /0 IPv4 prefixes in Get-DottedDecimalNotation",
+      "open"
+    ],
+    [
+      "Nasdaq/data-link-python",
+      56,
+      "Check the page limit before fetching another Data Link page",
+      "open"
+    ],
+    [
+      "man-group/arctic",
+      1027,
+      "Keep date chunks aligned with sorted rows and period bounds",
+      "open"
+    ],
+    [
+      "jumptrading/luddite",
+      21,
+      "Treat wildcard version requirements as unpinned",
+      "open"
+    ],
+    [
+      "twosigma/uberjob",
+      31,
+      "Clean up the staging file when os.replace fails",
+      "open"
+    ],
+    [
+      "man-group/PyBloqs",
+      179,
+      "Respect NumPy datetime64 units when serializing plot timestamps",
+      "open"
+    ],
+    [
+      "twosigma/beakerx_widgets",
+      100,
+      "Show CLI help when beakerx is run without a subcommand",
+      "open"
+    ],
+    [
+      "janestreet/PS7CompatibilityRules",
+      6,
+      "Check only the bound New-Object type in AvoidDeprecatedTypes",
+      "open"
+    ],
+    [
+      "twosigma/tensu",
+      11,
+      "Filter passing checks out of the Not Passing view",
+      "open"
+    ],
+    [
+      "janestreet/gtc2026",
+      2,
+      "Reject benchmark runs with no measured batches after warmup",
+      "open"
+    ],
+    [
+      "twosigma/frost",
+      1198,
+      "fpga: reject duplicate clock and slack columns in path reports",
+      "closed"
+    ],
+    [
+      "bp/resqpy",
+      955,
+      "Use XML Schema types for stratigraphic indices",
+      "open"
+    ],
+    [
+      "janestreet/gtc2026",
+      1,
+      "Pass sequence lengths to the model in test_forward",
+      "open"
+    ],
+    [
+      "twosigma/memento",
+      26,
+      "Make binary and NumPy arguments JSON serializable",
+      "open"
+    ],
+    [
+      "bp/ResSimpy",
+      536,
+      "Expose datetime format strings on DateFormat",
+      "open"
+    ],
+    [
+      "jpmorganchase/dataquery-sdk",
+      102,
+      "Preserve named columns for flat time series models",
+      "open"
+    ],
+    [
+      "equinor/ert",
+      15359,
+      "Use target ensemble size for runpath loads",
+      "draft"
+    ],
+    [
+      "google/sbsim",
+      213,
+      "Use local clock time for hour-of-day features across DST transitions",
+      "open"
+    ],
+    [
+      "NVIDIA/earth2studio",
+      1547,
+      "Preserve microseconds and historical years in timearray_to_datetime",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2452,
+      "fix(eva): return long and short precision series for a single date",
+      "open"
+    ],
+    [
+      "apple/coremltools",
+      2971,
+      "Preserve ambiguous channel axes through constexpr operations",
+      "open"
+    ],
+    [
+      "ranaroussi/quantstats",
+      621,
+      "Include total losses in Monte Carlo CAGR statistics",
+      "open"
+    ],
+    [
+      "electricitymaps/electricitymaps-contrib",
+      9049,
+      "fix(US-NY): select NYISO files by New York calendar date",
+      "open"
+    ],
+    [
+      "awslabs/gluonts",
+      3393,
+      "Preserve the label shape when counting masked forecast targets",
+      "open"
+    ],
+    [
+      "bsolomon1124/pyfinance",
+      50,
+      "Annualize the periodic threshold in TSeries.sortino_ratio",
+      "open"
+    ],
+    [
+      "bsolomon1124/pyfinance",
+      49,
+      "Build ShortPutLadder with a bull put spread",
+      "open"
+    ],
+    [
+      "kinverarity1/lasio",
+      620,
+      "Restore missing numeric sentinels in aggressive and all null policies",
+      "open"
+    ]
+  ],
+  "forecasts": [
+    {
+      "metric": "wti",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": 82.24,
+      "z": -1.4213473615820713,
+      "direction": 1,
+      "end_value": 84.71,
+      "end_date": "2026-12-03",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": -9.560000000000002,
+      "z": -1.001359509246327,
+      "direction": 1,
+      "end_value": -14.810000000000002,
+      "end_date": "2026-12-03",
+      "hit": false
+    },
+    {
+      "metric": "crack_321",
+      "issued": "2026-11-26",
+      "as_of": "2026-11-24",
+      "start_value": 33.498000000000026,
+      "z": -1.0817781688676689,
+      "direction": 1,
+      "end_value": 31.182,
+      "end_date": "2026-12-03",
+      "hit": false
+    },
+    {
+      "metric": "brent",
+      "issued": "2026-12-03",
+      "as_of": "2026-12-01",
+      "start_value": 98.28,
+      "z": 1.1910538841875145,
+      "direction": -1,
+      "end_value": 90.83,
+      "end_date": "2026-12-10",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-12-03",
+      "as_of": "2026-12-01",
+      "start_value": -11.560000000000002,
+      "z": -1.0523559781555651,
+      "direction": 1,
+      "end_value": -7.079999999999998,
+      "end_date": "2026-12-10",
+      "hit": true
+    },
+    {
+      "metric": "brent",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": 101.36,
+      "z": 1.6408359065876175,
+      "direction": -1,
+      "end_value": 92.59,
+      "end_date": "2026-12-17",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": -17.150000000000006,
+      "z": -1.5193142428201505,
+      "direction": 1,
+      "end_value": -8.920000000000002,
+      "end_date": "2026-12-17",
+      "hit": true
+    },
+    {
+      "metric": "crack_321",
+      "issued": "2026-12-10",
+      "as_of": "2026-12-08",
+      "start_value": 27.580000000000002,
+      "z": -1.7628135769903854,
+      "direction": 1,
+      "end_value": 25.964,
+      "end_date": "2026-12-17",
+      "hit": false
+    }
+  ]
+}
