@@ -2,6 +2,12 @@
   "asOf": "2026-12-30",
   "pulls": [
     [
+      "equinor/fmu-ensemble",
+      308,
+      "Keep only shared realizations in EnsembleCombination.get_smry()",
+      "open"
+    ],
+    [
       "google-research/timesfm",
       613,
       "Skip unused autoregressive steps for short TimesFM 2.5 forecasts",
