@@ -1,6 +1,282 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "pulls": [
+    [
+      "google/sbsim",
+      220,
+      "Apply electricity prices and emission rates over each local hour",
+      "open"
+    ],
+    [
+      "twosigma/memento",
+      31,
+      "Include nested dictionary values in memory cache estimates",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      219,
+      "Use local calendar days for occupancy across weekends",
+      "open"
+    ],
+    [
+      "google/etils",
+      881,
+      "Keep float32 projections stable across normal magnitudes",
+      "open"
+    ],
+    [
+      "twosigma/memento",
+      30,
+      "Keep empty cache lookups out of MemoryStorageBackend.list_functions",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      218,
+      "Choose setpoint plot transitions on the local calendar",
+      "open"
+    ],
+    [
+      "twosigma/memento",
+      29,
+      "Return readable logical keys from filesystem listings",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2491,
+      "fix(utils): preserve stride and inclusive bounds in IndexData label slices",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      478,
+      "Preserve the original exception when a scoped thread-local key is deleted",
+      "open"
+    ],
+    [
+      "google-research/timesfm",
+      618,
+      "Store one missing-covariate flag per TimesFM 3 PyTorch query",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      217,
+      "Preserve discrete sensor values during observation normalization",
+      "open"
+    ],
+    [
+      "twosigma/memento",
+      28,
+      "Evict stale memory results when a replacement exceeds the cache budget",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2490,
+      "fix(utils): support explicit axes in SingleData sum and mean",
+      "open"
+    ],
+    [
+      "bp/resqpy",
+      959,
+      "Accept integer grid boxes regardless of NumPy storage width",
+      "open"
+    ],
+    [
+      "man-group/pytest-plugins",
+      270,
+      "pytest-shutil: preserve the original exception when TempDir cleanup fails",
+      "open"
+    ],
+    [
+      "man-group/pytest-plugins",
+      269,
+      "pytest-shutil: use the platform separator for child PYTHONPATH",
+      "open"
+    ],
+    [
+      "google/etils",
+      880,
+      "Pair nested entries on an epy.ContextManager with their own exits",
+      "open"
+    ],
+    [
+      "google/grain",
+      1547,
+      "Reject mismatched sequence lengths and mapping keys in Python tree maps",
+      "open"
+    ],
+    [
+      "google/etils",
+      879,
+      "Check all zip_dict keys before yielding partial results",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      216,
+      "Keep fractional seconds on the correct side of the epoch",
+      "open"
+    ],
+    [
+      "google/sbsim",
+      215,
+      "Respect measured zero brake horsepower in pump power",
+      "open"
+    ],
+    [
+      "Nasdaq/data-link-python",
+      59,
+      "Drop deprecated query aliases when the current name is already supplied",
+      "open"
+    ],
+    [
+      "google-research/timesfm",
+      616,
+      "Bound PyTorch query padding masks to the batch window",
+      "open"
+    ],
+    [
+      "man-group/PyBloqs",
+      182,
+      "Convert offset-aware datetimes to UTC and retain milliseconds",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      477,
+      "Resume error counting after a timing summary JSON round trip",
+      "open"
+    ],
+    [
+      "google/grain",
+      1546,
+      "Raise IndexError for empty slice and reindex views",
+      "open"
+    ],
+    [
+      "bp/resqpy",
+      958,
+      "Preserve short trailing comments in keyword files",
+      "open"
+    ],
+    [
+      "Nasdaq/data-link-python",
+      58,
+      "Validate the entire column suffix in dataset codes",
+      "open"
+    ],
+    [
+      "jumptrading/luddite",
+      22,
+      "Close package index responses on early returns and errors",
+      "open"
+    ],
+    [
+      "man-group/PyBloqs",
+      181,
+      "Preserve CSS declaration order when merging configuration",
+      "open"
+    ],
+    [
+      "bsolomon1124/pyfinance",
+      57,
+      "Include flat periods in nonzero return threshold comparisons",
+      "open"
+    ],
+    [
+      "google/etils",
+      878,
+      "Apply parallel_map leaf predicates only to input trees",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2489,
+      "fix(utils): honor first-occurrence lookup for duplicate Index labels",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      476,
+      "Honor flatten_complex_keys inside tuples",
+      "open"
+    ],
+    [
+      "google/grain",
+      1545,
+      "Calculate reassigned sequential shards from the original source",
+      "open"
+    ],
+    [
+      "google-research/timesfm",
+      615,
+      "Skip inline SQL formatting for batches that must use Parquet",
+      "open"
+    ],
+    [
+      "man-group/pytest-plugins",
+      268,
+      "pytest-profiling: keep separate runs when sanitized names collide",
+      "open"
+    ],
+    [
+      "google/etils",
+      877,
+      "Keep custom leaves intact when unflattening Python trees",
+      "open"
+    ],
+    [
+      "equinor/fmu-ensemble",
+      309,
+      "Ignore empty realizations when combining summary dates",
+      "open"
+    ],
+    [
+      "Nasdaq/data-link-python",
+      57,
+      "Serialize nested Series filters consistently with list filters",
+      "open"
+    ],
+    [
+      "bp/resqpy",
+      957,
+      "Normalize grid vectors without masking neighboring cells",
+      "open"
+    ],
+    [
+      "bsolomon1124/pyfinance",
+      56,
+      "Keep the sample and window axes for singleton rolling windows",
+      "open"
+    ],
+    [
+      "microsoft/qlib",
+      2488,
+      "fix(utils): select MultiData rows and columns independently",
+      "open"
+    ],
+    [
+      "google-research/timesfm",
+      614,
+      "Retain one channel per query for point-only PyTorch forecasts",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      475,
+      "Isolate contextual overrides across asyncio tasks",
+      "open"
+    ],
+    [
+      "google/grain",
+      1544,
+      "Reject mismatched shapes before parallel batch copies",
+      "open"
+    ],
     [
       "equinor/fmu-ensemble",
       308,
@@ -365,6 +641,50 @@
       "direction": 1,
       "end_value": 25.964,
       "end_date": "2026-12-17",
+      "hit": false
+    },
+    {
+      "metric": "wti",
+      "issued": "2026-12-17",
+      "as_of": "2026-12-15",
+      "start_value": 77.73,
+      "z": -2.0413790897007584,
+      "direction": 1,
+      "end_value": 83.18,
+      "end_date": "2026-12-24",
+      "hit": true
+    },
+    {
+      "metric": "brent",
+      "issued": "2026-12-17",
+      "as_of": "2026-12-15",
+      "start_value": 83.33,
+      "z": -2.003270282540164,
+      "direction": 1,
+      "end_value": 90.11,
+      "end_date": "2026-12-24",
+      "hit": true
+    },
+    {
+      "metric": "wti_brent",
+      "issued": "2026-12-17",
+      "as_of": "2026-12-15",
+      "start_value": -5.599999999999994,
+      "z": 1.066682513968957,
+      "direction": -1,
+      "end_value": -6.929999999999993,
+      "end_date": "2026-12-24",
+      "hit": true
+    },
+    {
+      "metric": "crack_321",
+      "issued": "2026-12-17",
+      "as_of": "2026-12-15",
+      "start_value": 25.912000000000017,
+      "z": -1.4097474479132528,
+      "direction": 1,
+      "end_value": 20.783999999999992,
+      "end_date": "2026-12-24",
       "hit": false
     }
   ]
