@@ -3,6 +3,12 @@
   "pulls": [
     [
       "bp/resqpy",
+      961,
+      "Clarify unit index order and contact sides in StratigraphicColumnRank",
+      "open"
+    ],
+    [
+      "bp/resqpy",
       960,
       "Avoid zero areas for thin triangles in 2D and 3D",
       "open"
