@@ -29,7 +29,7 @@
       "man-group/dtale",
       1027,
       "Keep dict_merge results independent when one input is empty",
-      "open"
+      "merged"
     ],
     [
       "kinverarity1/lasio",
