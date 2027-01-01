@@ -2,6 +2,12 @@
   "asOf": "2027-01-01",
   "pulls": [
     [
+      "man-group/dtale",
+      1035,
+      "Preserve missing values when formatting pandas period columns",
+      "open"
+    ],
+    [
       "bp/resqpy",
       961,
       "Clarify unit index order and contact sides in StratigraphicColumnRank",
