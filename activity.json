@@ -2,6 +2,48 @@
   "asOf": "2026-12-31",
   "pulls": [
     [
+      "bp/resqpy",
+      960,
+      "Avoid zero areas for thin triangles in 2D and 3D",
+      "open"
+    ],
+    [
+      "ranaroussi/quantstats",
+      698,
+      "Return NaN for expected returns with no observations",
+      "open"
+    ],
+    [
+      "google/etils",
+      882,
+      "Preserve mapping entries with identical key representations",
+      "open"
+    ],
+    [
+      "man-group/dtale",
+      1027,
+      "Keep dict_merge results independent when one input is empty",
+      "open"
+    ],
+    [
+      "kinverarity1/lasio",
+      621,
+      "Create missing curves when the reference curve contains text",
+      "open"
+    ],
+    [
+      "google/pyglove",
+      479,
+      "Keep an empty KeyPathSet empty after rebasing",
+      "open"
+    ],
+    [
+      "bsolomon1124/pyfinance",
+      58,
+      "Honor open date bounds on unsorted frames in dropcols",
+      "open"
+    ],
+    [
       "man-group/pytest-plugins",
       271,
       "Set up the Ubuntu Python matrix with pyenv and venv",
