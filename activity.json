@@ -2,6 +2,12 @@
   "asOf": "2026-12-31",
   "pulls": [
     [
+      "man-group/pytest-plugins",
+      271,
+      "Set up the Ubuntu Python matrix with pyenv and venv",
+      "open"
+    ],
+    [
       "google/sbsim",
       220,
       "Apply electricity prices and emission rates over each local hour",
