@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "pulls": [
     [
       "bp/resqpy",
@@ -52,7 +52,7 @@
     [
       "man-group/pytest-plugins",
       271,
-      "Set up the Ubuntu Python matrix with pyenv and venv",
+      "Restore Ubuntu CI setup and initialize the devpi test user on fresh servers",
       "open"
     ],
     [
